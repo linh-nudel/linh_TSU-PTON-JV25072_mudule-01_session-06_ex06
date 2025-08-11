@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.section-title {
+    color: #111;
+    border-left: 4px solid red;
+    padding-left: 8px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.card {
+    position: relative;
+    width: 350px;
+}
+
+.card-img {
+    width: 100%;
+    display: block;
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient (to top, rgba(0,0,0,0.😎, rgba(0,0,0,0)));
+    color: white;
+    padding: 10px;
+    width: 100%;
+}
+
+.card-text {
+    font-size: 14px;
+}
+
+.sub-text {
+    font-size: 13px;
+    color: #444;
+    margin: 5px 0;
+}
+
+/* Component bài viết 03 */
+.news-item {
+    display: flex;
+    gap: 10px;
+    max-width: 600px;
+}
+
+.news-img {
+    width: 150px;
+    height: auto;
+}
+
+.news-content {
+    flex: 1;
+}
+
+.tag {
+    font-size: 12px;
+    color: gray;
+}
+
+.news-title {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.news-desc {
+    font-size: 14px;
+    color: #555;
+}
+
+.source, .views {
+    font-size: 12px;
+    color: gray;
+}
